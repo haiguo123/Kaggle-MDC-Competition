@@ -1,7 +1,11 @@
 # Kaggle MDC Competition Solution (Top 5%) 🏆
 The Kaggle MDC Competition aims to build an automated system that reads academic essays and identifies **dataset citations**: for each referenced dataset source, the system needs to detect the citation and determine whether it is a **primary** reference (original dataset/source) or a **secondary** reference (a dataset mention via another paper/source).
 
-This repository contains my solution for the Kaggle MDC Competition (https://www.kaggle.com/code/hguo5uwedu/hg-mdc), achieving a **Top 5%** ranking on the leaderboard.  
+This repository contains my solution for the Kaggle MDC Competition (https://www.kaggle.com/code/hguo5uwedu/hg-mdc), achieving a **Top 5%** ranking on the leaderboard:
+- Parse and normalize 2K+ academic PDFs by layout-aware text extraction and section boundary detection with PyMuPDF, delivering standardized datasets leveraging Pandas and Polars.
+- Extracted dataset identifiers via regex and filtered candidates using Qwen 2.5 via vLLM with multiple-choice logits, prompt engineering, and threshold tuning.
+- Cutting down manual annotation by 80% with reproducible pipeline for scalable data monitoring.
+
 The solution is built around an end-to-end document understanding pipeline, including **PDF parsing, NLP-based text extraction, LLM-based inference with vLLM, and constrained decoding with logits processors** to produce structured predictions for submission.
 
 ## Key Features
